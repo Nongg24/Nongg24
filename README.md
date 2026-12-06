@@ -20,6 +20,5 @@
     <img src="https://skillicons.dev/icons?i=vscode,git,github,pycharm" /><br>
 </div>
 <br/>
-![https://github.com/jstrieb/github-stats](https://raw.githubusercontent.com/Nongg24/upgraded-octo-disco/refs/heads/master/generated/overview.svg#gh-dark-mode-only)
 
 <h6 align="center" style="opacity: 0.6;"><i>"be doing anything but coding..."</i></h6>
